@@ -1,5 +1,11 @@
-Flying Ball Game
+just a test project made for fun / learning.
 
-Place all files in the same folder and run (Run Flying Ball.bat)
+how it work:
+simple python game using pygame.
+u use left and right arrow keys to move the red ball and catch the falling black squares to get score.
+if a square hit the bottom without touching the ball then game over.
+it also got basic particles, background image (background.jpg), button hover sound (hover.wav), pause button and english/chinese switch.
 
-install (pip install pygame)
+to run:
+pip install pygame
+python flying_ball.py
